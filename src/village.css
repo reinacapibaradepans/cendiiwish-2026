@@ -1,0 +1,92 @@
+html{scroll-padding-top:82px}
+.home-boulevard{position:relative;isolation:isolate;min-height:70vh;background:#101f39;padding:24px 0 52px}
+.boulevard-landscape{position:sticky;top:0;height:100vh;margin-bottom:-100vh;z-index:-2;pointer-events:none;background:linear-gradient(#101d36a6,#102541b3 65%,#0e2541c9),url('/assets/pueblo.webp') center 54% / cover no-repeat}
+.boulevard-snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.boulevard-snow i{position:absolute;left:var(--snow-x);top:-9px;width:var(--snow-size);height:var(--snow-size);border-radius:50%;background:#fbfaff;box-shadow:0 0 5px #f4fbffb3;opacity:.78;animation:cendii-flake var(--snow-time) var(--snow-d) linear infinite}
+@keyframes cendii-flake{to{transform:translate(13vw,104vh)}}
+.home-sections{position:relative;display:grid;gap:16px}
+.section-jumps{display:flex;flex-wrap:wrap;gap:7px;padding:4px 0 3px}
+.section-jumps a{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border:1px solid #cfddf675;border-radius:999px;background:#10243ecf;color:#fffbf3;font-size:.85rem;font-weight:700}
+.section-jumps a:hover{background:#294871}
+.home-section{--section-accent:#254d73;border:1px solid #d6e3f2;border-radius:17px;color:#193754;background:#fffaf1;box-shadow:0 5px 18px #0a142c35;overflow:hidden;scroll-margin-top:11px}
+.home-section-destino{--section-accent:#685299}
+.home-section-mascota{--section-accent:#a44956}
+.home-section-memes{--section-accent:#2c7c65}
+.home-section-cartitas{--section-accent:#a34456}
+.home-section-awards{--section-accent:#8d6029}
+.home-section-ranking{--section-accent:#386c82}
+.home-section summary{list-style:none;display:flex;align-items:center;gap:11px;padding:14px 16px;cursor:pointer;background:color-mix(in srgb,var(--section-accent) 9%,#fffaf1);min-width:0}
+.home-section summary::-webkit-details-marker{display:none}
+.home-section summary:hover{background:color-mix(in srgb,var(--section-accent) 15%,#fffaf1)}
+.home-section-title{min-width:0}
+.home-section-title strong{display:block;margin:0;color:#162e4c;font:680 clamp(1.35rem,3vw,2.05rem)/1.12 Fredoka,sans-serif}
+.home-section-title small{display:block;margin-top:3px;color:#4a6079;font-size:.86rem}
+.home-section-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:var(--section-accent);color:#fff9eb}
+.home-section-arrow{flex:none;margin-left:auto;color:var(--section-accent);transition:transform .22s}
+.home-section[open] .home-section-arrow{transform:rotate(180deg)}
+.home-section .home-panel{min-height:0}
+.home-panel .route-body{padding:14px}
+.home-section .arcade-embedded{padding:0 14px 14px}
+.arcade-embedded .arcade-card-grid{margin-top:13px}
+@media(max-width:640px){
+  html{scroll-padding-top:71px}
+  .home-boulevard{padding:15px 0 32px}.home-sections{gap:11px}
+  .home-section summary{padding:10px 11px;gap:7px}
+  .home-section-title small{font-size:.76rem}
+  .home-section-icon{width:34px;height:34px;flex-basis:34px;border-radius:8px}
+  .home-section-icon svg{width:19px}
+  .home-panel .route-body{padding:8px}
+  .home-section .arcade-embedded{padding:0 8px 8px}
+  .arcade-embedded .arcade-card-grid{margin-top:9px}
+}
+@media(prefers-reduced-motion:reduce){.boulevard-snow,.home-section-arrow{animation:none;transition:none}.boulevard-snow{display:none}}
+[data-motion='off'] .boulevard-snow{display:none}
+.home-section-destino .home-panel{background:radial-gradient(ellipse at 80% 0,#392d63,#151834 77%);color:#fff0cb}
+.home-section-destino .panel h3{font:680 1.55rem Fredoka,sans-serif;margin:0 0 4px}
+.tarot .btn-outline{align-self:start}
+.tarot-count{margin:10px 0 6px;color:#f8df9a;font-size:.85rem;font-weight:700}
+.home-panel .tarot-deck{margin-top:0}
+.tarot-deck button{position:relative;background:#262248 url('/assets/tarot/reverso.webp') center/cover no-repeat;border:1px solid #caa05c;color:#fff1c8;box-shadow:1px 3px 7px #0d102b90}
+.tarot-deck button:hover:not(:disabled),.tarot-deck button:focus-visible{background:#49336b url('/assets/tarot/reverso.webp') center/cover no-repeat;translate:0 -3px;filter:brightness(1.18)}
+.tarot-deck button span{display:inline-grid;place-items:center;min-width:1.2em;min-height:1.2em;border-radius:999px;background:#1c1a3fbc}
+.tarot-deck button[aria-pressed=true]{opacity:.65}
+.tarot-illustration{display:block;max-width:136px;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:6px;border:1px solid #dcb46b;box-shadow:0 4px 10px #130f2c77}
+.tarot-slot h4,.horoscope-reading h4{font:680 1.2rem Fredoka,sans-serif;color:#ffe5aa;margin:0}
+.tarot-slot:has(img){align-content:start}
+.horoscope-reading{border:1px solid #897ab0;border-radius:12px;padding:11px;background:#2c2550}
+.horoscope-reading p{margin:5px 0}
+.crystal-consult{justify-items:center;text-align:center}
+.crystal-consult>label{width:min(100%,540px)}
+.crystal-sphere{width:122px;height:122px;display:grid;place-items:center;border:1px solid #ffe3ba9a;border-radius:50%;background:radial-gradient(ellipse at 32% 22%,#d4eeff 0%,#93b2f3 20%,#7662bd 44%,#302154 80%);color:#fff4c4;box-shadow:inset 0 -12px 22px #170f3f88,0 11px 28px #100e25b0;transition:scale .2s}
+.crystal-sphere:not(:disabled):hover{scale:1.06}
+.crystal-answer{padding:12px 15px;border-radius:10px;background:#302654;border:1px solid #8371a1;color:#fff5dc;width:min(100%,540px);overflow-wrap:anywhere;animation:oracle-reveal .3s ease-out}
+.crystal-answer small{color:#e6d0ff}
+.crystal-answer p{margin:6px 0;font-weight:700}
+@keyframes oracle-reveal{from{opacity:0;translate:0 5px}to{opacity:1;translate:0}}
+.cendii-photo{align-items:start}
+.photo-preview{display:grid;gap:6px;min-width:0}
+.photo-preview canvas{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 0 #d6b982}
+.photo-preview small{padding:3px 2px;color:#4f6180}
+.photo-options{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.photo-adjust{min-width:0;border:1px solid #c9d7e9;border-radius:10px;display:grid;gap:8px}
+.photo-adjust input{width:100%}
+.photo-file{display:flex;align-items:center;gap:7px;min-width:0;color:#3c5677}
+.photo-file span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.award-action-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}
+.award-action-tabs .btn{background:#edf1f7;color:#233a57;border:1px solid #9db0c6}
+.award-action-tabs .btn[aria-pressed=true]{background:#f6d787;color:#31253c;border-color:#eac975}
+.award-mini-count{font-weight:700;font-size:.9rem;color:#3c5a79}
+.home-section-awards .gala-board{padding-top:14px}
+.home-section-awards .gala-garland{display:none}
+.music-panel{max-height:calc(100dvh - 85px);overflow:auto}
+.music-youtube-actions{display:flex;align-items:center;gap:5px;margin-top:9px}
+.music-youtube-actions .btn{padding:7px 8px;font-size:.8rem;text-align:left;min-height:36px}
+.music-link-form{margin-top:7px}
+@media(max-width:600px){.tarot-slot h4{font-size:.95rem}.tarot-slot p{font-size:.79rem}.tarot-deck button{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.crystal-answer,.tarot-deck button{animation:none;transition:none}}
+@media(min-width:931px) and (max-width:1320px){
+  .mobile-menu{display:inline-flex}
+  .primary-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fffaf2;padding:10px 18px;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;border-bottom:1px solid #e9ddcb;box-shadow:0 8px 16px #2133571f}
+  .primary-nav.open{display:grid}
+  .primary-nav a svg{display:block}
+}
